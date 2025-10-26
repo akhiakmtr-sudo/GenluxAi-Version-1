@@ -1,0 +1,5 @@
+{
+  "name": "Genlux AI",
+  "description": "An AI-powered application for generating stunning images and videos. Create visuals from text prompts or by uploading your own images, leveraging the power of Google's Imagen and Veo models.",
+  "requestFramePermissions": []
+}
